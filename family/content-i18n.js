@@ -1,11 +1,11 @@
 window.FAMILY_I18N = {
   uk: {
     htmlLang: "uk",
-    pageTitle: "Родовід і хроніка сім'ї Набок · Коливошко · Носик (1649–1955)",
-    eyebrow: "Сімейний архів та історична хроніка · 1649–1955",
+    pageTitle: "Родовід і хроніка сім'ї Набок · Коливошко · Носик (~1660–2026)",
+    eyebrow: "Сімейний архів та історична хроніка · ~1660–2026 (горизонт 1649)",
     heroTitle: "Від козацької Опішні й давнього Любеча до млинів на Усяжі",
-    heroSub: "Інтерактивне родовідне дерево (191 особа, 11 поколінь) та жива історія епох, сіл, містечок і першоджерел чотирьох родових ліній: Полтавщини, Чернігівського Полісся та Білорусі.",
-    statYears: "1649–1955",
+    heroSub: "Інтерактивне родовідне дерево (191 особа, 11 поколінь углиб до ~1660-х років) та жива історія епох, сіл, містечок і першоджерел чотирьох родових ліній.",
+    statYears: "~1660–2026",
     statYearsLabel: "Документальне охоплення",
     statPeopleLabel: "Персон у дереві GEDCOM",
     statGenLabel: "Поколінь від Сергія Набока",
@@ -49,8 +49,18 @@ window.FAMILY_I18N = {
       primaryScan: "Архівне першоджерело",
       copyLink: "Скопіювати посилання",
       copied: "Скопійовано!",
-      mapTitle: "Карта родових коренів і міграцій (1649–1955)",
-      mapHint: "Натисніть на точку на карті, щоб переглянути паспорт села або містечка."
+      mapTitle: "Карта родових коренів і міграцій (~1660–1955)",
+      mapHint: "Натисніть на кнопку регіону для наближення або на точку на карті, щоб відкрити паспорт села.",
+      mapZoomAll: "Уся карта",
+      mapZoomPoltava: "Полтавщина",
+      mapZoomChernihiv: "Чернігівщина",
+      mapZoomBelarus: "Білорусь",
+      linesIntro: [
+        { branch: "poltava", title: "Полтавщина · Набок / Лисоконь", depth: "11 поколінь · до ~1660", detail: "Остап Набоченко та Лук'ян Лисоконь · Книшівка → Броварки", targetId: "@I59@" },
+        { branch: "chernihiv", title: "Чернігівщина · Коливошко / Колпета", depth: "11 поколінь · до ~1660", detail: "Симеон Коливошка та Сила Кулпета · Губарі → Скитьки → Розсудів", targetId: "@I80@" },
+        { branch: "belarus", title: "Білорусь · Носик", depth: "8 поколінь · до ~1750", detail: "Бейнус Носик · Карпилівка біля Острошицького Городка → Москва", targetId: "@I176@" },
+        { branch: "belarus", title: "Білорусь · Дорфман / Русинов / Епштейн", depth: "6 поколінь · до ~1800", detail: "Берко Русинов та Ар'є Дорфман · Сміловичі / Щедрин", targetId: "@I119@" }
+      ]
     },
     events: [
       {
@@ -203,11 +213,11 @@ window.FAMILY_I18N = {
 
   en: {
     htmlLang: "en",
-    pageTitle: "Family Tree & Historical Chronicle — Nabok · Kolyvoshko · Nossik (1649–1955)",
-    eyebrow: "Family Archive & Historical Chronicle · 1649–1955",
+    pageTitle: "Family Tree & Historical Chronicle — Nabok · Kolyvoshko · Nossik (~1660–2026)",
+    eyebrow: "Family Archive & Historical Chronicle · ~1660–2026 (1649 horizon)",
     heroTitle: "From Cossack Oposhnia & Ancient Liubech to the Watermills on the Usyazha",
-    heroSub: "Interactive family tree (191 individuals, 11 generations) paired with the living history of epochs, villages, shtetls, and primary sources across four ancestral lines in Poltava, Chernihiv Polesia, and Belarus.",
-    statYears: "1649–1955",
+    heroSub: "Interactive family tree (191 individuals, 11 generations back to the ~1660s) paired with the living history of epochs, villages, shtetls, and primary sources across four ancestral lines.",
+    statYears: "~1660–2026",
     statYearsLabel: "Documented historical span",
     statPeopleLabel: "Individuals in GEDCOM tree",
     statGenLabel: "Generations from Serhii Nabok",
@@ -251,8 +261,18 @@ window.FAMILY_I18N = {
       primaryScan: "Primary Archival Source",
       copyLink: "Copy direct link",
       copied: "Copied!",
-      mapTitle: "Map of Ancestral Roots & Migrations (1649–1955)",
-      mapHint: "Click any pin on the map to inspect that village or shtetl passport."
+      mapTitle: "Map of Ancestral Roots & Migrations (~1660–1955)",
+      mapHint: "Use region zoom buttons or click any pin on the map to inspect that village or shtetl passport.",
+      mapZoomAll: "Full Map",
+      mapZoomPoltava: "Poltava",
+      mapZoomChernihiv: "Chernihiv",
+      mapZoomBelarus: "Belarus",
+      linesIntro: [
+        { branch: "poltava", title: "Poltava · Nabok / Lysokon", depth: "11 generations · to ~1660", detail: "Ostap Nabochenko & Lukian Lysokon · Knyshovka → Brovarky", targetId: "@I59@" },
+        { branch: "chernihiv", title: "Chernihiv · Kolyvoshko / Kolpeta", depth: "11 generations · to ~1660", detail: "Symeon Kolyvoshka & Syla Kulpeta · Hubari → Skitky → Rozsudiv", targetId: "@I80@" },
+        { branch: "belarus", title: "Belarus · Nossik", depth: "8 generations · to ~1750", detail: "Beinus Nosik · Karpilovka near Ostroshitskiy Gorodok → Moscow", targetId: "@I176@" },
+        { branch: "belarus", title: "Belarus · Dorfman / Rusinov / Epstein", depth: "6 generations · to ~1800", detail: "Berko Rusinov & Arye Dorfman · Smilovichi / Shchedrin", targetId: "@I119@" }
+      ]
     },
     events: [
       {
@@ -405,11 +425,11 @@ window.FAMILY_I18N = {
 
   ru: {
     htmlLang: "ru",
-    pageTitle: "Семейное дерево и хроника — Набок · Коливошко · Носик (1649–1955)",
-    eyebrow: "Семейный архив и историческая хроника · 1649–1955",
+    pageTitle: "Семейное дерево и хроника — Набок · Коливошко · Носик (~1660–2026)",
+    eyebrow: "Семейный архив и историческая хроника · ~1660–2026 (горизонт 1649)",
     heroTitle: "От казацкой Опошни и древнего Любеча до мельниц на Усяже",
-    heroSub: "Интерактивное родословное дерево (191 персона, 11 поколений) и живая история эпох, сёл, местечек и первоисточников четырёх родовых линий: Полтавщины, Черниговского Полесья и Беларуси.",
-    statYears: "1649–1955",
+    heroSub: "Интерактивное родословное дерево (191 персона, 11 поколений вглубь до ~1660-х годов) и живая история эпох, сёл, местечек и первоисточников четырёх родовых линий.",
+    statYears: "~1660–2026",
     statYearsLabel: "Документальный охват хроники",
     statPeopleLabel: "Персон в дереве GEDCOM",
     statGenLabel: "Поколений от Сергея Набока",
@@ -453,8 +473,18 @@ window.FAMILY_I18N = {
       primaryScan: "Архивный первоисточник",
       copyLink: "Скопировать ссылку",
       copied: "Скопировано!",
-      mapTitle: "Карта родовых корней и миграций (1649–1955)",
-      mapHint: "Нажмите на точку на карте, чтобы открыть паспорт села или местечка."
+      mapTitle: "Карта родовых корней и миграций (~1660–1955)",
+      mapHint: "Нажмите на кнопку региона для приближения или на точку на карте, чтобы открыть паспорт села.",
+      mapZoomAll: "Вся карта",
+      mapZoomPoltava: "Полтавщина",
+      mapZoomChernihiv: "Черниговщина",
+      mapZoomBelarus: "Беларусь",
+      linesIntro: [
+        { branch: "poltava", title: "Полтавщина · Набок / Лисоконь", depth: "11 поколений · до ~1660", detail: "Остап Набоченко и Лукьян Лисоконь · Кнышовка → Броварки", targetId: "@I59@" },
+        { branch: "chernihiv", title: "Черниговщина · Коливошко / Колпета", depth: "11 поколений · до ~1660", detail: "Симеон Коливошка и Сила Кулпета · Губари → Скитьки → Розсудов", targetId: "@I80@" },
+        { branch: "belarus", title: "Беларусь · Носик", depth: "8 поколений · до ~1750", detail: "Бейнус Носик · Карпиловка близ Острошицкого Городка → Москва", targetId: "@I176@" },
+        { branch: "belarus", title: "Беларусь · Дорфман / Русинов / Эпштейн", depth: "6 поколений · до ~1800", detail: "Берко Русинов и Арье Дорфман · Смиловичи / Щедрин", targetId: "@I119@" }
+      ]
     },
     events: [
       {
