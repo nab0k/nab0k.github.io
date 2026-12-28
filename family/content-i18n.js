@@ -162,9 +162,9 @@ window.FAMILY_I18N = {
       {
         year: "Осінь 1943–1955",
         branch: "chernihiv",
-        title: "Битва за Дніпро під Любечем, фронт Макара і зустріч гілок на Донбасі",
-        ancestors: "Тетяна Коливошко (1928, Розсудів) · Макар Набок (1922, Броварки, ст. лейтенант) · Зінаїда Набок (1956)",
-        body: "Восени 1943 року через Любеч, Губарі, Скитьки й Розсудів пройшла Битва за Дніпро. 27–28 жовтня 1943 в одному бою 55-ї сд під Лоєвом (за 15 км від дому) загинули Антон Сидорович і Никифор Пантелійович Коливошки зі Скитьків; із Губарів воювали брати Іван і Олексій Колевашки. Після визволення Тетяну (з приписаними двома роками — 1926 замість 1928) відправили на відкачування затоплених шахт Донбасу, де поєдналися чернігівська й полтавська гілки родини."
+        title: "Битва за Дніпро під Любечем, Донбас і зустріч гілок у Бессарабії",
+        ancestors: "Тетяна Коливошко (1928, Розсудів) · Уляна Коливошко · Макар Набок (1922, Броварки, ст. лейтенант) · Зінаїда Набок (1956)",
+        body: "Восени 1943 року через Любеч, Губарі, Скитьки й Розсудів пройшла Битва за Дніпро. 27–28 жовтня 1943 в одному бою 55-ї сд під Лоєвом (за 15 км від дому) загинули Антон Сидорович і Никифор Пантелійович Коливошки зі Скитьків; із Губарів воювали брати Іван і Олексій Колевашки. Після визволення Тетяну (з приписаними двома роками — 1926 замість 1928) відправили на відкачування затоплених шахт Донбасу. Звідти її витягла сестра Уляна й привезла до Бессарабії, де Тетяна познайомилася з Макаром — так поєдналися чернігівська й полтавська гілки родини."
       }
     ],
     places: [
@@ -374,9 +374,9 @@ window.FAMILY_I18N = {
       {
         year: "Autumn 1943–1955",
         branch: "chernihiv",
-        title: "Battle of the Dnieper at Liubech, Makar's Frontline & Meeting in the Donbas",
-        ancestors: "Tetiana Kolyvoshko (1928, Rozsudiv) · Makar Nabok (1922, Brovarky, Sr. Lt.) · Zinaida Nabok (1956)",
-        body: "In autumn 1943, the Battle of the Dnieper swept directly through Liubech, Hubari, Skitky, and Rozsudiv. On October 27–28, 1943, Anton Sydorovych and Nykyfor Panteleiovych Kolyvoshko from Skitky were killed in the same 55th Rifle Division battle near Loyew — just 15 km from home; brothers Ivan and Oleksii Kolevashko fought from Hubari. After liberation, young Tetiana (with two years added to her passport — 1926 instead of 1928) was conscripted to pump flooded Donbas coal mines, where the Chernihiv and Poltava branches finally met."
+        title: "Battle of the Dnieper at Liubech, the Donbas & Meeting in Bessarabia",
+        ancestors: "Tetiana Kolyvoshko (1928, Rozsudiv) · Uliana Kolyvoshko · Makar Nabok (1922, Brovarky, Sr. Lt.) · Zinaida Nabok (1956)",
+        body: "In autumn 1943, the Battle of the Dnieper swept directly through Liubech, Hubari, Skitky, and Rozsudiv. On October 27–28, 1943, Anton Sydorovych and Nykyfor Panteleiovych Kolyvoshko from Skitky were killed in the same 55th Rifle Division battle near Loyew — just 15 km from home; brothers Ivan and Oleksii Kolevashko fought from Hubari. After liberation, young Tetiana (with two years added to her passport — 1926 instead of 1928) was sent to pump flooded Donbas coal mines. Her sister Uliana pulled her out of the Donbas and brought her to Bessarabia, where Tetiana met Makar — uniting the Chernihiv and Poltava branches of the family."
       }
     ],
     places: [
@@ -586,9 +586,9 @@ window.FAMILY_I18N = {
       {
         year: "Осень 1943–1955",
         branch: "chernihiv",
-        title: "Битва за Днепр под Любечем, фронт Макара и встреча двух веток на Донбассе",
-        ancestors: "Татьяна Коливошко (1928, Розсудов) · Макар Набок (1922, Броварки, ст. лейтенант) · Зинаида Набок (1956)",
-        body: "Осенью 1943 года через Любеч, Губари, Скитьки и Розсудов прошла Битва за Днепр. 27–28 октября 1943 в одном бою 55-й сд под Лоевом (в 15 км от дома) погибли Антон Сидорович и Никифор Пантелеевич Коливошко из Скитьков; из Губарей воевали братья Иван и Алексей Колевашко. После освобождения Татьяну (с приписанными в паспорте двумя годами — 1926 вместо 1928) отправили на откачку затопленных шахт Донбасса, где и соединились черниговская и полтавская ветки семьи."
+        title: "Битва за Днепр под Любечем, Донбасс и встреча двух веток в Бессарабии",
+        ancestors: "Татьяна Коливошко (1928, Розсудов) · Ульяна Коливошко · Макар Набок (1922, Броварки, ст. лейтенант) · Зинаида Набок (1956)",
+        body: "Осенью 1943 года через Любеч, Губари, Скитьки и Розсудов прошла Битва за Днепр. 27–28 октября 1943 в одном бою 55-й сд под Лоевом (в 15 км от дома) погибли Антон Сидорович и Никифор Пантелеевич Коливошко из Скитьков; из Губарей воевали братья Иван и Алексей Колевашко. После освобождения Татьяну (с приписанными в паспорте двумя годами — 1926 вместо 1928) отправили на откачку затопленных шахт Донбасса. Оттуда её вытащила сестра Ульяна и привезла в Бессарабию, где Татьяна и познакомилась с Макаром — так соединились черниговская и полтавская ветки семьи."
       }
     ],
     places: [
