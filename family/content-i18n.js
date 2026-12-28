@@ -6,14 +6,14 @@ window.FAMILY_I18N = {
     heroTitle: "Від козацької Опішні й давнього Любеча до млинів на Усяжі",
     heroSub: "Інтерактивне родовідне дерево (191 особа, 11 поколінь) та жива історія епох, сіл, містечок і першоджерел чотирьох родових ліній: Полтавщини, Чернігівського Полісся та Білорусі.",
     statYears: "1649–1955",
-    statYearsLabel: "Документальний охоплення",
+    statYearsLabel: "Документальне охоплення",
     statPeopleLabel: "Персон у дереві GEDCOM",
     statGenLabel: "Поколінь від Сергія Набока",
     statPlacesLabel: "Сіл і містечок із паспортами",
     tabs: {
       tree: "Родовідне дерево",
       timeline: "Хроніка епох",
-      places: "Паспорти місць",
+      places: "Карта і паспорти місць",
       gallery: "Архівні скани",
       sources: "Джерела"
     },
@@ -42,7 +42,15 @@ window.FAMILY_I18N = {
       genLabel: "Покоління",
       ancestorsPrefix: "Предки в цю епоху:",
       noResults: "За цим запитом нічого не знайдено.",
-      galleryIntro: "Натисніть на будь-який скан, щоб відкрити документ у повному розмірі."
+      galleryIntro: "Натисніть на будь-який скан, щоб відкрити документ у повному розмірі.",
+      fanView: "Віяло поколінь",
+      listView: "Список поколінь",
+      duringLife: "Що відбувалося за життя",
+      primaryScan: "Архівне першоджерело",
+      copyLink: "Скопіювати посилання",
+      copied: "Скопійовано!",
+      mapTitle: "Карта родових коренів і міграцій (1649–1955)",
+      mapHint: "Натисніть на точку на карті, щоб переглянути паспорт села або містечка."
     },
     events: [
       {
@@ -207,7 +215,7 @@ window.FAMILY_I18N = {
     tabs: {
       tree: "Family Tree",
       timeline: "Historical Timeline",
-      places: "Place Passports",
+      places: "Map & Place Passports",
       gallery: "Archival Scans",
       sources: "Sources"
     },
@@ -236,7 +244,15 @@ window.FAMILY_I18N = {
       genLabel: "Generation",
       ancestorsPrefix: "Ancestors in this era:",
       noResults: "No matching entries found.",
-      galleryIntro: "Click any scan to view the primary archival document full-size."
+      galleryIntro: "Click any scan to view the primary archival document full-size.",
+      fanView: "Fan Chart",
+      listView: "Pedigree List",
+      duringLife: "During Their Lifetime",
+      primaryScan: "Primary Archival Source",
+      copyLink: "Copy direct link",
+      copied: "Copied!",
+      mapTitle: "Map of Ancestral Roots & Migrations (1649–1955)",
+      mapHint: "Click any pin on the map to inspect that village or shtetl passport."
     },
     events: [
       {
@@ -401,7 +417,7 @@ window.FAMILY_I18N = {
     tabs: {
       tree: "Семейное дерево",
       timeline: "Лента времени",
-      places: "Паспорта мест",
+      places: "Карта и паспорта мест",
       gallery: "Архивные сканы",
       sources: "Источники"
     },
@@ -430,7 +446,15 @@ window.FAMILY_I18N = {
       genLabel: "Поколение",
       ancestorsPrefix: "Предки в эту эпоху:",
       noResults: "По этому запросу ничего не найдено.",
-      galleryIntro: "Нажмите на любой скан, чтобы рассмотреть документ в полном размере."
+      galleryIntro: "Нажмите на любой скан, чтобы рассмотреть документ в полном размере.",
+      fanView: "Веер поколений",
+      listView: "Список поколений",
+      duringLife: "Что происходило при жизни",
+      primaryScan: "Архивный первоисточник",
+      copyLink: "Скопировать ссылку",
+      copied: "Скопировано!",
+      mapTitle: "Карта родовых корней и миграций (1649–1955)",
+      mapHint: "Нажмите на точку на карте, чтобы открыть паспорт села или местечка."
     },
     events: [
       {
