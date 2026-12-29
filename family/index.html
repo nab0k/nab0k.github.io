@@ -572,8 +572,9 @@
 
     const EVENT_SPANS = [
       [1649, 1668], [1655, 1732], [1693, 1720], [1708, 1718], [1750, 1793],
-      [1765, 1786], [1782, 1795], [1812, 1813], [1842, 1897], [1859, 1900],
-      [1932, 1936], [1941, 1945], [1943, 1955]
+      [1765, 1786], [1782, 1795], [1812, 1813], [1827, 1856], [1842, 1897],
+      [1861, 1878], [1859, 1900], [1905, 1911], [1914, 1921], [1932, 1936],
+      [1941, 1945], [1943, 1955]
     ];
 
     const PLACE_COORDS = [
@@ -783,8 +784,8 @@
         <g class="fan-wedge ${selectedId === focusId ? "selected" : ""} ${rootHit}"
            data-pid="${focusId}" onclick="selectPerson('${focusId}')">
           <circle cx="${cx}" cy="${cy}" r="${r0 - 2}" fill="#0a2441" stroke="#fbf9f2" stroke-width="2" />
-          <text x="${cx}" y="${cy - 3}" text-anchor="middle" fill="#f7f1e4" font-size="10.5" font-weight="700" font-family="Inter, sans-serif">${shortName(rootP).slice(0, 14)}</text>
-          <text x="${cx}" y="${cy + 12}" text-anchor="middle" fill="#d8b487" font-size="9.5">${rootP.by || "2026"}</text>
+          <text x="${cx}" y="${rootP.by ? cy - 3 : cy + 4}" text-anchor="middle" fill="#f7f1e4" font-size="10.5" font-weight="700" font-family="Inter, sans-serif">${shortName(rootP).slice(0, 14)}</text>
+          ${rootP.by ? `<text x="${cx}" y="${cy + 12}" text-anchor="middle" fill="#d8b487" font-size="9.5">${rootP.by}</text>` : ""}
         </g>
       `);
 
@@ -814,10 +815,10 @@
             let rot = aMid;
             if (rot > 90) rot -= 180;
             if (rot < -90) rot += 180;
-            const maxChars = span >= 34 ? 16 : (span >= 20 ? 11 : 8);
-            const nm = (span >= 28 ? shortName(p) : pName(p).split(" ")[0]).slice(0, maxChars);
+            const maxChars = span >= 38 ? 16 : (span >= 22 ? 10 : 7);
+            const nm = (span >= 32 ? shortName(p) : pName(p).split(" ")[0]).slice(0, maxChars);
             const yr = p.by ? String(p.by) : "";
-            const fs = depth <= 2 ? 10.5 : (depth <= 5 ? 9 : 8.2);
+            const fs = depth <= 2 ? 10 : (depth <= 5 ? 8.5 : 7.6);
             labelMarkup = `
               <g transform="translate(${pos.x.toFixed(1)}, ${pos.y.toFixed(1)}) rotate(${rot.toFixed(1)})">
                 <text x="0" y="${yr ? -1.5 : 3}" text-anchor="middle" fill="${textClr}" font-size="${fs}" font-weight="700" font-family="Inter, sans-serif">${nm}</text>
@@ -860,7 +861,7 @@
 
       wrap.innerHTML = `
         <div class="fan-viewport">
-          <svg class="fan-svg" id="fanSvgEl" style="max-width:${Math.round(780 * fanZoom)}px;width:${Math.round(100 * fanZoom)}%;" viewBox="10 10 760 740" role="img" aria-label="11-Generation Family Sunburst">
+          <svg class="fan-svg" id="fanSvgEl" style="max-width:${Math.round(780 * fanZoom)}px;width:${Math.round(100 * fanZoom)}%;" viewBox="0 -26 780 790" role="img" aria-label="11-Generation Family Sunburst">
             ${svgParts.join("")}
             <g pointer-events="none" opacity="0.6" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#526476">
               <text x="390" y="${cy + r0 + ringW * 2 + 11}" text-anchor="middle">~1900</text>
@@ -956,10 +957,10 @@
       const out = [];
       Ldata.events.forEach((ev, idx) => {
         const [es, ee] = EVENT_SPANS[idx];
-        const branchOk = p.branch === "root" || ev.branch === p.branch || (idx === 12 && (p.branch === "poltava" || p.branch === "chernihiv"));
+        const branchOk = p.branch === "root" || ev.branch === p.branch || (idx === 16 && (p.branch === "poltava" || p.branch === "chernihiv"));
         if (branchOk && es <= end && ee >= start) out.push({ idx, ev });
       });
-      return out.slice(0, 3);
+      return out.slice(0, 4);
     }
 
     function getKinshipLabel(p) {
@@ -1034,6 +1035,18 @@
         ${p.parents.length ? `<div class="profile-row"><strong>${Ldata.treeUi.parents}:</strong><br>${relChips(p.parents)}</div>` : ""}
         ${p.spouses.length ? `<div class="profile-row"><strong>${Ldata.treeUi.spouses}:</strong><br>${relChips(p.spouses)}</div>` : ""}
         ${p.children.length ? `<div class="profile-row"><strong>${Ldata.treeUi.children}:</strong><br>${relChips(p.children)}</div>` : ""}
+        ${p.notes && p.notes.length ? `
+          <div class="profile-row">
+            <strong>${Ldata.treeUi.archivalNotes}:</strong>
+            ${p.notes.map(nt => `<div style="margin-top:5px;font-size:12.5px;color:#2c3e50;line-height:1.5;">${nt}</div>`).join("")}
+          </div>` : ""}
+        ${p.sources && p.sources.length ? `
+          <div class="profile-row">
+            <strong>${Ldata.treeUi.archivalSources}:</strong>
+            <ul style="margin:5px 0 0;padding-left:16px;font-size:12px;color:var(--slate);">
+              ${p.sources.map(sr => `<li style="margin-bottom:3px;">${sr}</li>`).join("")}
+            </ul>
+          </div>` : ""}
         ${lifeEvs.length ? `
           <div class="profile-row">
             <strong>${Ldata.treeUi.duringLife}:</strong>
@@ -1115,15 +1128,15 @@
       if (typeof L === "undefined") return;
       const langData = t();
       if (!leafletMap) {
-        leafletMap = L.map("rootsMap", { scrollWheelZoom: false }).setView([52.1, 31.0], 6);
-        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-          attribution: "&copy; OpenStreetMap &copy; CARTO",
-          maxZoom: 15
+        leafletMap = L.map("rootsMap", { scrollWheelZoom: false }).setView([51.6, 30.8], 6);
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          attribution: "&copy; OpenStreetMap contributors",
+          maxZoom: 17
         }).addTo(leafletMap);
 
-        L.polyline([[49.956, 34.611], [50.436, 34.095], [50.320, 33.890], [49.066, 33.410]], { color: "#9c4a2d", weight: 2.2, dashArray: "6 6", opacity: 0.75 }).addTo(leafletMap);
-        L.polyline([[51.630, 30.720], [51.653, 30.656], [51.637, 30.630], [51.703, 30.658]], { color: "#255f4a", weight: 2.2, dashArray: "6 6", opacity: 0.8 }).addTo(leafletMap);
-        L.polyline([[54.066, 27.698], [53.900, 27.567], [53.750, 28.012]], { color: "#254874", weight: 2.2, dashArray: "6 6", opacity: 0.75 }).addTo(leafletMap);
+        L.polyline([[49.956, 34.611], [50.436, 34.095], [50.320, 33.890], [49.066, 33.410]], { color: "#9c4a2d", weight: 2.5, dashArray: "6 6", opacity: 0.85 }).addTo(leafletMap);
+        L.polyline([[51.630, 30.720], [51.653, 30.656], [51.637, 30.630], [51.703, 30.658]], { color: "#255f4a", weight: 2.5, dashArray: "6 6", opacity: 0.85 }).addTo(leafletMap);
+        L.polyline([[54.066, 27.698], [53.900, 27.567], [53.750, 28.012], [52.863, 29.669]], { color: "#254874", weight: 2.5, dashArray: "6 6", opacity: 0.85 }).addTo(leafletMap);
       }
 
       mapMarkers.forEach(m => leafletMap.removeLayer(m));
