@@ -102,7 +102,16 @@ window.FAMILY_I18N = {
         }
       ],
       "archivalNotes": "Архівні факти та деталі",
-      "archivalSources": "Документи та архівні джерела"
+      "archivalSources": "Документи та архівні джерела",
+      "siblings": "Брати й сестри",
+      "tabFamily": "Родина",
+      "tabDocs": "Документи",
+      "tabHistory": "Історія",
+      "docArchival": "✓ Архівний документ",
+      "docFamily": "○ Сімейне джерело",
+      "archivalOnly": "З архівними документами",
+      "backToRoot": "До Сергія",
+      "noNotesYet": "Додаткових архівних нотаток поки не додано — перегляньте вкладку «Документи»."
     },
     "events": [
       {
@@ -216,11 +225,18 @@ window.FAMILY_I18N = {
         "body": "За подвірним переписом 1920 року (ДАЧО Р-942-1-702) у селі Губарі було 12 дворів Коливошків із 79 (15% села!). Війна пройшла крізь кожну хату: у Михайла Даниловича двоє синів провели в армії 12 і 6 років, а в Афанасія, Захарія та Григорія сини ще були на службі."
       },
       {
-        "year": "1932–1936",
+        "year": "1932–1933",
         "branch": "poltava",
-        "title": "Голодомор у Броварках і Книшівці",
-        "ancestors": "Феоктист Петрович (1890) × Марфа Іванівна · близнюки Макар і Панас (10–11 років)",
-        "body": "Гадяцький район зазнав страшного удару штучного голоду. За даними Національної книги пам'яті жертв Голодомору (Полтавська область), документально підтверджено загибель 75 людей у Броварках і 84 людей у Книшівці. У 1936 році в Броварках закрили Георгіївську церкву й переобладнали її під клуб."
+        "title": "Голодомор на Полтавщині й Чернігівщині: Книшівка, Броварки, Губарі, Малий Зліїв",
+        "ancestors": "Набоки (Книшівка/Броварки: 4 жертви вкл. Набок Фанасій) · Коливошки (Губарі: Григорій і Марина) · Зубахи (Малий Зліїв: Кузьма)",
+        "body": "Штучний голод 1932–1933 рр. вдарив по обох українських гілках роду. У Національній книзі пам’яті (Полтавська обл., с. 54–55): у Броварках загинуло 75 людей (книги смертей ЗАГС не збереглися), у Книшівці — 84, серед них 4 Набоки: Іван (Панасович?), Салавета, Степанида та Фанасій (можливий слід брата-близнюка Макара — Панаса 1922 р.н.). На Чернігівщині (с. 489, 494; ДАЧО Ф. 9030): у Губарях померли від голоду Калівошко Григорій Львович (1878 р.н., березень 1933) і Калівошко Марина Тимофіївна, у Малому Злієві — Зубаха Кузьма (1933)."
+      },
+      {
+        "year": "1937–1938",
+        "branch": "poltava",
+        "title": "Великий терор: репресований Дмитро Дмитрович Набока з Книшівки",
+        "ancestors": "Дмитро Дмитрович Набока (1901 р.н., уродженець с. Книшівка) · Національний банк репресованих",
+        "body": "Хвиля сталінських репресій 1937–1938 років зачепила книшівську лінію Набоків. Уродженець с. Книшівка із селян Дмитро Дмитрович Набока (1901 р.н., працював касиром у с. Піски Лохвицького р-ну) був заарештований 7 грудня 1937 р. та засуджений Особливою нарадою при НКВС СРСР 22 лютого 1938 р. за ст. 54-1, 54-10 ч. 1 КК УРСР до 10 років таборів. Реабілітований 9 серпня 1957 р. (reabit.org.ua/?ID=171878)."
       },
       {
         "year": "1941–1945",
@@ -376,7 +392,8 @@ window.FAMILY_I18N = {
           "<strong>«Присяга Гадяцького полку 1718 року»</strong> (ЦДІАК / НАН України) — Остап Набоченко та Лук'ян Лисоконь (с. 104).",
           "<strong>О. В. Грановський</strong> — <em>«Полтавская епархия в её прошлом и настоящем» (1901)</em> та <em>«Справочная клировая книга на 1912 год»</em> (<code>histpol.pl.ua</code>).",
           "<strong>«Національна книга пам'яті жертв Голодомору 1932–1933. Полтавська область»</strong> — Броварки (75 жертв) та Книшівка (84 жертви).",
-          "<strong>ЦДІАК України:</strong> ф. 57, оп. 1, спр. 346 (Рум'янцевський опис Книшівки) та ф. 51, оп. 3, спр. 1733."
+          "<strong>ЦДІАК України:</strong> ф. 57, оп. 1, спр. 346 (Рум'янцевський опис Книшівки) та ф. 51, оп. 3, спр. 1733.",
+          "<strong>Національний банк репресованих (reabit.org.ua/?ID=171878)</strong> — Набока Дмитро Дмитрович (1901, с. Книшівка), арешт 07.12.1937, 10 років таборів, реабілітований 09.08.1957."
         ]
       },
       {
@@ -387,7 +404,8 @@ window.FAMILY_I18N = {
           "<strong>Свт. Філарет (Гумілевський)</strong> — <em>«Историко-статистическое описание Черниговской епархии» (1873–1874)</em>.",
           "<strong>Олександр Лазаревський</strong> — <em>«Описание старой Малороссии»</em>.",
           "<strong>ЦДІАК України, ф. 57, оп. 1, спр. 6</strong> — Рум'янцевський опис Любецької сотні 1765–1769 рр. (арк. 379 зв.: Євтихій Коливошка).",
-          "<strong>ДАЧО Р-942-1</strong> (подвірний перепис Скитьків 1920 р.) та документи <strong>ЦАМО ф. 58</strong> (бої під Лоєвом 27–28.10.1943)."
+          "<strong>ДАЧО Р-942-1</strong> (подвірний перепис Скитьків 1920 р.) та документи <strong>ЦАМО ф. 58</strong> (бої під Лоєвом 27–28.10.1943).",
+          "<strong>«Національна книга пам’яті жертв Голодомору 1932–1933. Чернігівська область»</strong> (с. 489, 494; ДАЧО Ф. 9030) — с. Губарі (Калівошко Григорій Львович 1878 р.н. та Марина Тимофіївна) і с. Малий Зліїв (Зубаха Кузьма)."
         ]
       },
       {
@@ -506,7 +524,16 @@ window.FAMILY_I18N = {
         }
       ],
       "archivalNotes": "Archival Facts & Details",
-      "archivalSources": "Documents & Archival Sources"
+      "archivalSources": "Documents & Archival Sources",
+      "siblings": "Siblings",
+      "tabFamily": "Family",
+      "tabDocs": "Documents",
+      "tabHistory": "History",
+      "docArchival": "✓ Archival record",
+      "docFamily": "○ Family source",
+      "archivalOnly": "With archival records",
+      "backToRoot": "Back to Serhii",
+      "noNotesYet": "No additional archival notes yet — check the Documents tab."
     },
     "events": [
       {
@@ -620,11 +647,18 @@ window.FAMILY_I18N = {
         "body": "The 1920 household census of Hubari (DAChO R-942-1-702) records 12 Kolyvoshko households out of 79 (15% of the village!). War touched every courtyard: Mykhailo Danylovych's two sons had spent 12 and 6 years in the army, while sons of Afanasii, Zakharii, and Hryhorii were still away in service."
       },
       {
-        "year": "1932–1936",
+        "year": "1932–1933",
         "branch": "poltava",
-        "title": "The Holodomor in Brovarky and Knyshovka",
-        "ancestors": "Feoktyst Petrovych (1890) × Marfa Ivanivna · twins Makar & Panas (aged 10–11)",
-        "body": "Forced collectivization and grain requisitions devastated Hadiach district. According to the National Memory Book of Holodomor Victims (Poltava Oblast), 75 victims are documented in Brovarky and 84 in Knyshovka. In 1936, St. George's Church in Brovarky was closed and converted into a village club."
+        "title": "The Holodomor in Poltava & Chernihiv: Knyshivka, Brovarky, Hubari & Malyi Zliiv",
+        "ancestors": "Nabok (Knyshivka/Brovarky: 4 victims incl. Fanasii Nabok) · Kolyvoshko (Hubari: Hryhorii & Maryna) · Zubakha (Malyi Zliiv: Kuzma)",
+        "body": "The man-made famine of 1932–1933 struck both Ukrainian branches. In the National Book of Memory (Poltava Vol., pp. 54–55): 75 died in Brovarky (civil death books lost) and 84 in Knyshivka, including 4 Naboks: Ivan (Panasovych?), Salaveta, Stepanyda, and Fanasii (a possible clue to Makar’s twin brother Panas, b. 1922). In Chernihiv (pp. 489, 494; DAChO F. 9030): in Hubari, Hryhorii Lvovych Kalivoshko (b. 1878, died March 1933) and Maryna Tymofiivna Kalivoshko starved to death; in Malyi Zliiv — Kuzma Zubakha (1933)."
+      },
+      {
+        "year": "1937–1938",
+        "branch": "poltava",
+        "title": "The Great Terror: Dmytro Dmytrovych Naboka of Knyshivka Sentenced to 10 Years",
+        "ancestors": "Dmytro Dmytrovych Naboka (b. 1901, Knyshivka) · National Bank of the Repressed",
+        "body": "Stalin’s Great Terror of 1937–1938 hit the Knyshivka Nabok line. Born in Knyshivka to a peasant family, Dmytro Dmytrovych Naboka (b. 1901, cashier in Pisky, Lokhvytsia district) was arrested on 7 December 1937 and sentenced by the NKVD Special Board on 22 February 1938 under Articles 54-1 & 54-10 to 10 years in labor camps. He was officially rehabilitated on 9 August 1957 (reabit.org.ua/?ID=171878)."
       },
       {
         "year": "1941–1945",
@@ -780,7 +814,8 @@ window.FAMILY_I18N = {
           "<strong>1718 Oath of the Hadiach Regiment</strong> (CDIAK / NASU) — Ostap Nabochenko & Lukian Lysokon (p. 104).",
           "<strong>A. V. Granovsky</strong> — <em>Poltava Eparchy in Its Past and Present (1901)</em> & <em>1912 Parish Directory</em> (<code>histpol.pl.ua</code>).",
           "<strong>National Memory Book of Holodomor Victims (Poltava Oblast)</strong> — Brovarky (75) and Knyshovka (84).",
-          "<strong>CDIAK Ukraine:</strong> f. 57, op. 1, spr. 346 (Knyshovka Rumyantsev Census) & f. 51, op. 3, spr. 1733."
+          "<strong>CDIAK Ukraine:</strong> f. 57, op. 1, spr. 346 (Knyshovka Rumyantsev Census) & f. 51, op. 3, spr. 1733.",
+          "<strong>National Bank of the Repressed (reabit.org.ua/?ID=171878)</strong> — Dmytro Dmytrovych Naboka (b. 1901, Knyshivka), arrested 07.12.1937, 10 years, rehabilitated 09.08.1957."
         ]
       },
       {
@@ -791,7 +826,8 @@ window.FAMILY_I18N = {
           "<strong>Archbishop Filaret (Gumilevsky)</strong> — <em>Historical-Statistical Description of the Chernihiv Eparchy (1873–1874)</em>.",
           "<strong>Oleksandr Lazarevsky</strong> — <em>Description of Old Little Russia</em>.",
           "<strong>CDIAK Ukraine, f. 57, op. 1, spr. 6</strong> — Rumyantsev Census of the Liubech Sotnia (fol. 379v: Yevtykhii Kolyvoshka).",
-          "<strong>DAChO R-942-1</strong> (1920 Skitky household census) & <strong>TsAMO f. 58</strong> (Oct 1943 Loyew battle records)."
+          "<strong>DAChO R-942-1</strong> (1920 Skitky household census) & <strong>TsAMO f. 58</strong> (Oct 1943 Loyew battle records).",
+          "<strong>National Book of Memory of Holodomor Victims 1932–1933: Chernihiv Oblast</strong> (pp. 489, 494; DAChO F. 9030) — Hubari (Hryhorii & Maryna Kalivoshko) and Malyi Zliiv (Kuzma Zubakha)."
         ]
       },
       {
@@ -910,7 +946,16 @@ window.FAMILY_I18N = {
         }
       ],
       "archivalNotes": "Архивные факты и детали",
-      "archivalSources": "Документы и архивные источники"
+      "archivalSources": "Документы и архивные источники",
+      "siblings": "Братья и сёстры",
+      "tabFamily": "Семья",
+      "tabDocs": "Документы",
+      "tabHistory": "История",
+      "docArchival": "✓ Архивный документ",
+      "docFamily": "○ Семейный источник",
+      "archivalOnly": "С архивными документами",
+      "backToRoot": "К Сергею",
+      "noNotesYet": "Дополнительных архивных заметок пока нет — откройте вкладку «Документы»."
     },
     "events": [
       {
@@ -1024,11 +1069,18 @@ window.FAMILY_I18N = {
         "body": "По подворной переписи 1920 года (ДАЧО Р-942-1-702) в деревне Губари насчитывалось 12 дворов Коливошко из 79 (15% деревни!). Война прошла через каждую хату: у Михаила Даниловича двое сыновей провели в армии 12 и 6 лет, а у Афанасия, Захария и Григория сыновья всё ещё были на службе."
       },
       {
-        "year": "1932–1936",
+        "year": "1932–1933",
         "branch": "poltava",
-        "title": "Голодомор в Броварках и Кнышовке",
-        "ancestors": "Феоктист Петрович (1890) × Марфа Ивановна · близнецы Макар и Панас (10–11 лет)",
-        "body": "На Гадячский район обрушился искусственный голод. По данным Национальной книги памяти жертв Голодомора (Полтавская область), документально подтверждена гибель 75 человек в Броварках и 84 человек в Кнышовке. В 1936 году в Броварках закрыли Георгиевскую церковь, переделав её под клуб."
+        "title": "Голодомор на Полтавщине и Черниговщине: Кнышовка, Броварки, Губари, Малый Злеев",
+        "ancestors": "Набоки (Кнышовка/Броварки: 4 жертвы вкл. Набок Фанасий) · Коливошко (Губари: Григорий и Марина) · Зубаха (Малый Злеев: Кузьма)",
+        "body": "Искусственный голод 1932–1933 гг. ударил по обеим украинским веткам рода. По Национальной книге памяти (Полтавская обл., с. 54–55): в Броварках погибло 75 человек (книги смертей ЗАГС не сохранились), в Кнышовке — 84, среди них 4 Набока: Иван (Панасович?), Салавета, Степанида и Фанасий (возможный след брата-близнеца Макара — Панаса 1922 г.р.). На Черниговщине (с. 489, 494; ДАЧО Ф. 9030): в Губарях от голода умерли Каливошко Григорий Львович (1878 г.р., март 1933) и Каливошко Марина Тимофеевна, в Малом Злееве — Зубаха Кузьма (1933)."
+      },
+      {
+        "year": "1937–1938",
+        "branch": "poltava",
+        "title": "Большой террор: репрессированный Дмитрий Дмитриевич Набока из Кнышовки",
+        "ancestors": "Дмитрий Дмитриевич Набока (1901 г.р., уроженец с. Кнышовка) · Национальный банк репрессированных",
+        "body": "Волна сталинских репрессий 1937–1938 годов затронула кнышовскую линию Набоков. Уроженец с. Кнышовка из крестьян Дмитрий Дмитриевич Набока (1901 г.р., кассир в с. Пески Лохвицкого р-на) был арестован 7 декабря 1937 г. и осуждён Особым совещанием при НКВД СССР 22 февраля 1938 г. по ст. 54-1, 54-10 ч. 1 УК УССР к 10 годам лагерей. Реабилитирован 9 августа 1957 г. (reabit.org.ua/?ID=171878)."
       },
       {
         "year": "1941–1945",
@@ -1184,7 +1236,8 @@ window.FAMILY_I18N = {
           "<strong>«Присяга Гадяцького полку 1718 року»</strong> (ЦДІАК / НАН України) — Остап Набоченко и Лукьян Лисоконь (с. 104).",
           "<strong>А. В. Грановский</strong> — <em>«Полтавская епархия в её прошлом и настоящем» (1901)</em> и <em>«Справочная клировая книга на 1912 год»</em> (<code>histpol.pl.ua</code>).",
           "<strong>«Національна книга пам'яті жертв Голодомору 1932–1933. Полтавська область»</strong> — Броварки (75 жертв) и Кнышовка (84 жертвы).",
-          "<strong>ЦДІАК України:</strong> ф. 57, оп. 1, спр. 346 (Румянцевская опись Кнышовки) и ф. 51, оп. 3, спр. 1733."
+          "<strong>ЦДІАК України:</strong> ф. 57, оп. 1, спр. 346 (Румянцевская опись Кнышовки) и ф. 51, оп. 3, спр. 1733.",
+          "<strong>Национальный банк репрессированных (reabit.org.ua/?ID=171878)</strong> — Набока Дмитрий Дмитриевич (1901, с. Кнышовка), арест 07.12.1937, 10 лет лагерей, реабилитирован 09.08.1957."
         ]
       },
       {
@@ -1195,7 +1248,8 @@ window.FAMILY_I18N = {
           "<strong>Свт. Філарет (Гумілевський)</strong> — <em>«Историко-статистическое описание Черниговской епархии» (1873–1874)</em>.",
           "<strong>Олександр Лазаревський</strong> — <em>«Описание старой Малороссии»</em>.",
           "<strong>ЦДІАК України, ф. 57, оп. 1, спр. 6</strong> — Румянцевская опись Любечской сотни 1765–1769 гг. (л. 379 об.: Евтихий Коливошка).",
-          "<strong>ДАЧО Р-942-1</strong> (подворная перепись Скитьков 1920 г.) и документы <strong>ЦАМО ф. 58</strong> (бои под Лоевом 27–28.10.1943)."
+          "<strong>ДАЧО Р-942-1</strong> (подворная перепись Скитьков 1920 г.) и документы <strong>ЦАМО ф. 58</strong> (бои под Лоевом 27–28.10.1943).",
+          "<strong>«Національна книга пам’яті жертв Голодомору 1932–1933. Чернігівська область»</strong> (с. 489, 494; ДАЧО Ф. 9030) — с. Губари (Каливошко Григорий Львович 1878 г.р. и Марина Тимофеевна) и с. Малый Злеев (Зубаха Кузьма)."
         ]
       },
       {
