@@ -380,6 +380,21 @@ window.FAMILY_I18N = {
         "src": "scans/grinkrug_nosik_handdrawn_tree.jpg",
         "title": "Рукописне дерево Михайла Грінкруга (~70 осіб)",
         "desc": "Сімейна схема гілки Носиків і Грінкругів, передана Оленою та Ритою Резніковими 27 грудня 2026 року."
+      },
+      {
+        "src": "scans/hadiach_1718_p104_knyshivka.jpg",
+        "title": "Присяга Гадяцького полку 1718 р., с. 104 — с. Книшівка (Лук’ян Лисоконь і Остап Набоченко)",
+        "desc": "Оригінал РДАДА ф. 140-1-32, арк. 64 зв. Двоє прямих предків 10-го покоління — Лук’ян Лисоконь і Остап Набоченко — стоять поруч серед 8 посполитих с. Книшівка. Фото Гадяцької публічної бібліотеки ім. Лесі Українки."
+      },
+      {
+        "src": "scans/hadiach_1718_p115_knyshivka.jpg",
+        "title": "Присяга Гадяцького полку 1718 р., с. 115 — с. Книшівка, посполиті (Михай Назоченко)",
+        "desc": "Оригінал РДАДА ф. 140-1-32, арк. 82 зв. Реєстр №30 посполитих с. Книшівка, які присягнули на місцях: запис «Михай Назоченко» (описка писаря замість Михайло Набоченко)."
+      },
+      {
+        "src": "scans/hadiach_1718_p477_nabochenko.jpg",
+        "title": "Присяга Гадяцького полку 1718 р., с. 477 — іменний покажчик (Остап Набоченко)",
+        "desc": "Іменний покажчик: «Набоченко Остап, посполитий с. Книшівка 104» — єдиний Наб* у всьому Гадяцькому полку 1718 р."
       }
     ],
     "sources": [
@@ -802,6 +817,21 @@ window.FAMILY_I18N = {
         "src": "scans/grinkrug_nosik_handdrawn_tree.jpg",
         "title": "Mikhail Grinkrug's Hand-Drawn Tree (~70 people)",
         "desc": "Family chart of the Nossik and Grinkrug branches shared by cousins Yelena and Rita Reznikova on Dec 27, 2026."
+      },
+      {
+        "src": "scans/hadiach_1718_p104_knyshivka.jpg",
+        "title": "1718 Hadiach Regiment Oath, p. 104 — Knyshivka (Lukian Lysokon & Ostap Nabochenko)",
+        "desc": "RGADA f. 140-1-32, fol. 64v. Two 10th-generation direct ancestors — Lukian Lysokon and Ostap Nabochenko — stand side by side among 8 Knyshivka peasants. Photo courtesy of Hadiach Public Library."
+      },
+      {
+        "src": "scans/hadiach_1718_p115_knyshivka.jpg",
+        "title": "1718 Hadiach Regiment Oath, p. 115 — Knyshivka peasants (Mykhai Nazochenko)",
+        "desc": "RGADA f. 140-1-32, fol. 82v. Local oath list of Knyshivka peasants: entry «Mykhai Nazochenko» (scribal misspelling of Mykhailo Nabochenko)."
+      },
+      {
+        "src": "scans/hadiach_1718_p477_nabochenko.jpg",
+        "title": "1718 Hadiach Regiment Oath, p. 477 — Name Index (Ostap Nabochenko)",
+        "desc": "Name index: «Nabochenko Ostap, peasant of Knyshivka, p. 104» — the only Nab* surname in the entire 1718 Hadiach Regiment."
       }
     ],
     "sources": [
@@ -1224,6 +1254,21 @@ window.FAMILY_I18N = {
         "src": "scans/grinkrug_nosik_handdrawn_tree.jpg",
         "title": "Рукописное древо Михаила Гринкруга (~70 персон)",
         "desc": "Семейная схема ветки Носиков и Гринкругов, переданная Еленой и Ритой Резниковыми 27 декабря 2026 года."
+      },
+      {
+        "src": "scans/hadiach_1718_p104_knyshivka.jpg",
+        "title": "Присяга Гадячского полка 1718 г., с. 104 — с. Кнышовка (Лукьян Лисоконь и Остап Набоченко)",
+        "desc": "РГАДА ф. 140-1-32, л. 64 об. Два прямых предка 10-го поколения — Лукьян Лисоконь и Остап Набоченко — стоят рядом среди 8 посполитых с. Кнышовка. Фото Гадячской публичной библиотеки им. Леси Украинки."
+      },
+      {
+        "src": "scans/hadiach_1718_p115_knyshivka.jpg",
+        "title": "Присяга Гадячского полка 1718 г., с. 115 — с. Кнышовка, посполитые (Михай Назоченко)",
+        "desc": "РГАДА ф. 140-1-32, л. 82 об. Реестр №30 посполитых с. Кнышовка, присягавших на местах: «Михай Назоченко» (описка писца вместо Михайло Набоченко)."
+      },
+      {
+        "src": "scans/hadiach_1718_p477_nabochenko.jpg",
+        "title": "Присяга Гадячского полка 1718 г., с. 477 — именной указатель (Остап Набоченко)",
+        "desc": "Именной указатель: «Набоченко Остап, посполитий с. Книшівка 104» — единственный Наб* во всём Гадячском полку 1718 г."
       }
     ],
     "sources": [
