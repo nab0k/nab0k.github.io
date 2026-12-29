@@ -333,6 +333,41 @@
       font-size: 12.5px; line-height: 1.45; color: var(--ink);
     }
     .doc-item-card.family-only { border-left-color: var(--gold); color: var(--slate); }
+    .doc-details {
+      margin-top: 7px; border: 1px solid var(--rule); border-left: 3px solid var(--navy-soft);
+      border-radius: 8px; background: var(--paper); overflow: hidden;
+    }
+    .doc-details summary {
+      padding: 8px 10px; cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--ink);
+      list-style: none; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+    }
+    .doc-details summary::-webkit-details-marker { display: none; }
+    .doc-details summary::after { content: "▾"; color: var(--gold); font-size: 13px; flex-shrink: 0; }
+    .doc-details[open] summary::after { content: "▴"; }
+    .doc-details-body {
+      padding: 0 10px 9px; border-top: 1px dashed var(--rule); font-size: 12px; color: #2c3e50; line-height: 1.5;
+    }
+    .note-box {
+      margin-top: 6px; padding: 8px 10px; border-radius: 8px; font-size: 12.5px; line-height: 1.52;
+      background: var(--paper); border: 1px solid var(--rule); color: #223447;
+    }
+    .note-box.hyp {
+      background: #fdf6e7; border-color: rgba(189,148,98,0.55); border-left: 3px solid #c98a2e;
+    }
+    .note-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      padding: 1px 6px; border-radius: 4px; margin-bottom: 4px;
+      background: rgba(201,138,46,0.16); color: #8a5a12;
+    }
+    .archive-doc-card {
+      background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--gold);
+      border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; box-shadow: var(--shadow);
+    }
+    .archive-doc-card.b-poltava { border-left-color: var(--poltava); }
+    .archive-doc-card.b-chernihiv { border-left-color: var(--chernihiv); }
+    .archive-doc-card.b-belarus { border-left-color: var(--belarus); }
+    .archive-doc-card h4 { margin: 5px 0 6px; font-size: 16.5px; line-height: 1.3; }
+    .archive-doc-auth { font-size: 13px; color: #2c3e50; line-height: 1.55; margin-bottom: 8px; }
 
     .rel-chip {
       display: inline-flex; align-items: center; gap: 5px; margin: 4px 4px 0 0; padding: 4px 9px;
@@ -568,7 +603,9 @@
 
     <!-- TAB 5: SOURCES -->
     <section id="tab-sources" class="section-panel">
-      <div id="sourcesContainer" class="sources-grid"></div>
+      <div class="filters" id="sourcesFilters"></div>
+      <div id="archiveDocsContainer"></div>
+      <div id="sourcesContainer" class="sources-grid" style="margin-top:22px;"></div>
     </section>
   </main>
 
@@ -643,6 +680,7 @@
     let fanZoom = 1;
     let timelineBranch = "all";
     let placeBranch = "all";
+    let sourceBranch = "all";
     let searchQuery = "";
     let leafletMap = null;
     let mapMarkers = [];
@@ -1077,10 +1115,31 @@
             </div>` : ""}
         `;
       } else if (profileTab === "docs") {
+        const smap = TREE.sourcesMap || {};
+        const sids = p.sourceIds || [];
+        let docsHtml = "";
+        if (sids.length) {
+          docsHtml = sids.map(sid => {
+            const s = smap[sid];
+            if (!s) return "";
+            const coPeople = (s.people || []).filter(id => id !== p.id && TREE.people[id]).slice(0, 8);
+            return `
+              <details class="doc-details" ${sids.length <= 2 ? "open" : ""}>
+                <summary><span>${s.year ? `<strong>${s.year}</strong> · ` : ""}${s.title}</span></summary>
+                <div class="doc-details-body">
+                  ${s.details ? `<div style="margin-top:6px;">${s.details}</div>` : ""}
+                  ${coPeople.length ? `<div style="margin-top:7px;"><strong>+ у документі:</strong><br>${relChips(coPeople)}</div>` : ""}
+                </div>
+              </details>
+            `;
+          }).join("");
+        } else {
+          docsHtml = (p.sources || []).map(sr => `<div class="doc-item-card ${isArch ? "" : "family-only"}">${sr}</div>`).join("");
+        }
         bodyHtml = `
           <div class="profile-row">
-            <strong>${Ldata.treeUi.archivalSources} (${p.sources ? p.sources.length : 0}):</strong>
-            ${(p.sources || []).map(sr => `<div class="doc-item-card ${isArch ? "" : "family-only"}">${sr}</div>`).join("")}
+            <strong>${Ldata.treeUi.archivalSources} (${sids.length || (p.sources ? p.sources.length : 0)}):</strong>
+            ${docsHtml}
           </div>
           ${scanObj ? `
             <div class="profile-row">
@@ -1092,11 +1151,13 @@
             </div>` : ""}
         `;
       } else {
+        const notesArr = (p.notes || []).map(nt => typeof nt === "string" ? { text: nt, hyp: false } : nt);
+        const hypTag = currentLang === "en" ? "Hypothesis / Unverified" : (currentLang === "ru" ? "Гипотеза / в проверке" : "Гіпотеза / у перевірці");
         bodyHtml = `
-          ${p.notes && p.notes.length ? `
+          ${notesArr.length ? `
             <div class="profile-row">
-              <strong>${Ldata.treeUi.archivalNotes}:</strong>
-              ${p.notes.map(nt => `<div style="margin-top:6px;font-size:12.5px;color:#2c3e50;line-height:1.52;">${nt}</div>`).join("")}
+              <strong>${Ldata.treeUi.archivalNotes} (${notesArr.length}):</strong>
+              ${notesArr.map(nt => `<div class="note-box ${nt.hyp ? "hyp" : ""}">${nt.hyp ? `<div class="note-tag">${hypTag}</div><br>` : ""}${nt.text}</div>`).join("")}
             </div>` : `<div class="profile-row" style="font-size:12.5px;color:var(--slate);">${Ldata.treeUi.noNotesYet}</div>`}
           ${lifeEvs.length ? `
             <div class="profile-row">
@@ -1284,6 +1345,35 @@
 
     function renderSources() {
       const Ldata = t();
+      renderFilterBar("sourcesFilters", sourceBranch, b => { sourceBranch = b; renderSources(); });
+      const smap = TREE.sourcesMap || {};
+      const q = searchQuery.trim().toLowerCase();
+      const docs = Object.values(smap).filter(s => {
+        const mb = sourceBranch === "all" || s.branch === sourceBranch;
+        const hay = (s.title + " " + s.details + " " + (s.year || "")).toLowerCase();
+        return mb && (!q || hay.includes(q));
+      }).sort((a, b) => (a.year || 9999) - (b.year || 9999));
+
+      const docsEl = document.getElementById("archiveDocsContainer");
+      const linkedLbl = currentLang === "en" ? "People in this record" : (currentLang === "ru" ? "Упомянутые в документе" : "Згадані в документі");
+      docsEl.innerHTML = docs.map(s => {
+        const chips = (s.people || []).filter(id => TREE.people[id]).map(id =>
+          `<span class="rel-chip" onclick="selectPerson('${id}', true)">${pName(TREE.people[id])}</span>`
+        ).join("");
+        return `
+          <article class="archive-doc-card b-${s.branch}">
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              ${s.year ? `<span class="year-badge">${s.year}</span>` : ""}
+              <span class="branch-badge branch-${s.branch}">${Ldata.branches[s.branch] || Ldata.branches.other}</span>
+              <span style="font-size:11.5px;color:var(--slate);">${s.id}</span>
+            </div>
+            <h4>${s.title}</h4>
+            ${s.details ? `<div class="archive-doc-auth">${s.details}</div>` : ""}
+            ${chips ? `<div style="font-size:12px;color:var(--slate);"><strong>${linkedLbl} (${s.people.length}):</strong><br>${chips}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+
       document.getElementById("sourcesContainer").innerHTML = Ldata.sources.map(g => `
         <div class="source-group">
           <span class="branch-badge branch-${g.branch}">${Ldata.branches[g.branch]}</span>
